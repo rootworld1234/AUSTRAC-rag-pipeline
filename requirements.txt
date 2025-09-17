@@ -1,0 +1,7 @@
+python-dotenv
+streamlit
+weaviate-client==4.16.5
+langchain
+python-dotenv
+langchain-openai
+openai
